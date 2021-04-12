@@ -15,4 +15,6 @@ Welcome to the kdh_ossw_2021 wiki!
 * 용어2
   * 용어 2-1
 # 문서링크
-[Test](http://github.com/sinbba77/study)
+[Test](http://github.com/kdh5602/kdh_ossw_2021)
+[미생성 문서1](http://github.com/kdh5602/kdh_ossw_2021/wiki/미생성)
+[[미생성 문서2]]
